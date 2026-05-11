@@ -1,6 +1,6 @@
 import subprocess, sys
 
-token = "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"
+token = "ghp_REDACTED"
 
 # Delete repos via GitHub API
 repos_to_delete = ["hooklab-micro-saas", "faceless-youtube-studio"]

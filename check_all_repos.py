@@ -1,6 +1,6 @@
 import sys, json, subprocess, os
 
-token = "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"
+token = "ghp_REDACTED"
 repos = [
     "hooklab-micro-saas",
     "delta-trader-portal",
